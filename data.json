@@ -1,0 +1,136 @@
+{
+  "users": [
+    {
+      "id": "S001",
+      "name": "Aarav Student",
+      "email": "student@pariksha.com",
+      "password": "student123",
+      "role": "student"
+    },
+    {
+      "id": "F001",
+      "name": "Priya Faculty",
+      "email": "faculty@pariksha.com",
+      "password": "faculty123",
+      "role": "faculty"
+    },
+    {
+      "id": "A001",
+      "name": "System Admin",
+      "email": "admin@pariksha.com",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ],
+  "exams": [
+    {
+      "id": "EX101",
+      "title": "Introduction to Programming",
+      "subject": "Computer Science",
+      "date": "2026-11-27T03:53:53.278Z",
+      "duration": 20,
+      "totalMarks": 10,
+      "status": "published",
+      "questions": [
+        {
+          "id": "Q1",
+          "text": "Which language is commonly used to write web page structure?",
+          "options": [
+            "HTML",
+            "SQL",
+            "C",
+            "Python"
+          ],
+          "answer": 0,
+          "marks": 2
+        },
+        {
+          "id": "Q2",
+          "text": "Which keyword declares a constant in JavaScript?",
+          "options": [
+            "var",
+            "let",
+            "const",
+            "static"
+          ],
+          "answer": 2,
+          "marks": 2
+        },
+        {
+          "id": "Q3",
+          "text": "What does CSS primarily control?",
+          "options": [
+            "Database",
+            "Page styling",
+            "Server hardware",
+            "File storage"
+          ],
+          "answer": 1,
+          "marks": 2
+        },
+        {
+          "id": "Q4",
+          "text": "Which data structure follows FIFO?",
+          "options": [
+            "Stack",
+            "Tree",
+            "Queue",
+            "Graph"
+          ],
+          "answer": 2,
+          "marks": 2
+        },
+        {
+          "id": "Q5",
+          "text": "Which protocol is used to transfer web pages?",
+          "options": [
+            "HTTP",
+            "FTP only",
+            "SMTP",
+            "SSH"
+          ],
+          "answer": 0,
+          "marks": 2
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "id": "AT1795755626384",
+      "examId": "EX101",
+      "examTitle": "Introduction to Programming",
+      "studentId": "S001",
+      "studentName": "Aarav Student",
+      "answers": {
+        "0": 0,
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "score": 6,
+      "totalMarks": 10,
+      "submittedAt": "2026-11-27T05:00:26.384Z",
+      "status": "Submitted"
+    }
+  ],
+  "logs": [
+    {
+      "id": "738c6915-2f6f-4b83-84bd-9bc047f5ace5",
+      "studentId": "S001",
+      "studentName": "Aarav Student",
+      "examId": "EX101",
+      "event": "Started examination",
+      "time": "2026-11-27T04:59:31.385Z"
+    },
+    {
+      "id": "363b8bba-1423-4384-83cc-8ae326301c12",
+      "studentId": "S001",
+      "studentName": "Aarav Student",
+      "examId": "EX101",
+      "event": "Started examination",
+      "time": "2026-11-27T04:59:58.372Z"
+    }
+  ]
+}

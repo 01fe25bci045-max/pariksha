@@ -1,0 +1,13 @@
+{
+  "name": "pariksha-web-application",
+  "version": "1.0.0",
+  "description": "Pariksha online examination system demonstration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
